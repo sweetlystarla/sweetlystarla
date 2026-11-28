@@ -1,1 +1,0 @@
-![Alt text](https://www.tumblr.com/search/white%20dividers?src=typed_query)
