@@ -4,4 +4,4 @@
   [pronounspage](https://en.pronouns.page/@amiangel) 
 
 &nbsp;&nbsp; <div align="center">
- ✧ 
+  hi i'm starla! i'm mostly found in bakery or where my friends are. i love meeting new people, so feel free to int w me!!
