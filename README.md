@@ -2,17 +2,17 @@
  &nbsp;&nbsp; <div align="center">  
 
 
-     ⌞    𝒔tarla   ♫     star   ⌝ 
+     ⌞    𝒔tarla   ♫     𝒔tar   ⌝ 
   
-               ︶ ⏝   .   he  /  him     ♡︎     𓉸  
-           .    mizuki akiyama kamioshi  ♡︎  ⏔⏔ 
+      ✧         ︶ ⏝   .   he  /  him     ♡︎     𓉸  
+   
+        ⏔   .    mizuki akiyama kamioshi  ♡︎  ⏔⏔ 
                
 
 
 &nbsp;&nbsp; <div align="center">
 
-  c*h always encouraged. if you see me, feel free to int w me! i love meeting new people. 
-  w2i if im offtab or afk 
+  hihi! pls bmf and feel free to c*h or int w me, i love meeting new people! i'm very cool and friendly i don't bite. w2i if i'm offtab or afk 
   
 &ensp;&ensp;&ensp;
 
